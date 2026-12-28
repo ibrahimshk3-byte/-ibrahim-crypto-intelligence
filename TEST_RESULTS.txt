@@ -1,0 +1,29 @@
+test_backtest_no_future (test_bot.BotTests.test_backtest_no_future) ... ok
+test_closed_candles (test_bot.BotTests.test_closed_candles) ... ok
+test_duplicate_scan (test_bot.BotTests.test_duplicate_scan) ... ok
+test_ema (test_bot.BotTests.test_ema) ... ok
+test_expiry (test_bot.BotTests.test_expiry) ... ok
+test_indicators_and_gap (test_bot.BotTests.test_indicators_and_gap) ... ok
+test_long_and_short_levels (test_bot.BotTests.test_long_and_short_levels) ... ok
+test_short_stop_gap (test_bot.BotTests.test_short_stop_gap) ... ok
+test_signal_and_telegram (test_bot.BotTests.test_signal_and_telegram) ... ok
+test_state_roundtrip (test_bot.BotTests.test_state_roundtrip) ... ok
+test_stop_first (test_bot.BotTests.test_stop_first) ... ok
+test_strategy_rules (test_bot.BotTests.test_strategy_rules) ... ok
+test_targets_not_duplicated (test_bot.BotTests.test_targets_not_duplicated) ... ok
+test_universe (test_bot.BotTests.test_universe) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.014s
+
+OK
+Universe 1; complete fresh scans 1/1; open 0
+Signals generated: 1
+Universe 1; complete fresh scans 0/0; open 1
+Signals generated: 0
+Ibrahim Crypto Intelligence: Telegram connection successful. Signal-only bot.
+
+Workflow YAML syntax: parsed successfully (both workflows).
+Live Binance public ping: HTTP 200.
+Live universe/candle retrieval: not verified (integration test did not finish within build time).
+Live Telegram delivery and hosted workflow: not tested; credentials/deployment needed.

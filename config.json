@@ -1,0 +1,14 @@
+{
+  "top_n": 50,
+  "min_quote_volume": 10000000,
+  "min_score": 85,
+  "atr_stop_multiplier": 1.5,
+  "max_alerts_per_scan": 5,
+  "max_open_signals": 20,
+  "expiry_hours": 48,
+  "workers": 5,
+  "max_signal_age_minutes": 12,
+  "excluded_bases": ["USDC","USDP","TUSD","FDUSD","DAI","USDS","USD1","USDE","EUR","EURI","AEUR","BUSD","PYUSD","XUSD","U","USDD","XAUT","PAXG"],
+  "binance_url": "https://data-api.binance.vision",
+  "news_context": true
+}
