@@ -7,7 +7,7 @@
       "expires": 1798630688797,
       "hit": 0,
       "id": "PEPEUSDT:-1:1798457888797",
-      "last": 1798458000000,
+      "last": 1798460700000,
       "opened": 1798457888797,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -27,11 +27,38 @@
         3.649635990202705e-06,
         3.619453985304057e-06
       ]
+    },
+    "SOXLBUSDT": {
+      "atr": 0.14936133982162444,
+      "entry": 35.6,
+      "expires": 1798633761108,
+      "hit": 0,
+      "id": "SOXLBUSDT:-1:1798460961108",
+      "last": 1798461000000,
+      "opened": 1798460961108,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned"
+      ],
+      "reference": 35.64,
+      "risk": 0.22404200973243665,
+      "score": 85,
+      "side": -1,
+      "stop": 35.82404200973244,
+      "symbol": "SOXLBUSDT",
+      "targets": [
+        35.375957990267565,
+        35.15191598053513,
+        34.92787397080269
+      ]
     }
   },
   "pending": [],
   "report_day": "2026-12-28",
   "seen": {
-    "PEPEUSDT:-1": 1798457888797
+    "PEPEUSDT:-1": 1798457888797,
+    "SOXLBUSDT:-1": 1798460961108
   }
 }
