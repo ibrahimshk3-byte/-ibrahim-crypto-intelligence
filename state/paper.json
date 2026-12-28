@@ -1,14 +1,16 @@
 {
-  "closed": [],
-  "open": {
-    "PEPEUSDT": {
+  "closed": [
+    {
       "atr": 2.0121336599098436e-08,
+      "closed": 1798464300000,
       "entry": 3.71e-06,
+      "exit": 3.740182004898648e-06,
       "expires": 1798630688797,
       "hit": 0,
       "id": "PEPEUSDT:-1:1798457888797",
-      "last": 1798460700000,
+      "last": 1798464000000,
       "opened": 1798457888797,
+      "r": -1.0000000000000062,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -20,6 +22,7 @@
       "risk": 3.0182004898647654e-08,
       "score": 90,
       "side": -1,
+      "status": "SL",
       "stop": 3.740182004898648e-06,
       "symbol": "PEPEUSDT",
       "targets": [
@@ -28,14 +31,17 @@
         3.619453985304057e-06
       ]
     },
-    "SOXLBUSDT": {
+    {
       "atr": 0.14936133982162444,
+      "closed": 1798461600000,
       "entry": 35.6,
+      "exit": 35.82404200973244,
       "expires": 1798633761108,
       "hit": 0,
       "id": "SOXLBUSDT:-1:1798460961108",
-      "last": 1798461000000,
+      "last": 1798461300000,
       "opened": 1798460961108,
+      "r": -0.9999999999999972,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -46,6 +52,7 @@
       "risk": 0.22404200973243665,
       "score": 85,
       "side": -1,
+      "status": "SL",
       "stop": 35.82404200973244,
       "symbol": "SOXLBUSDT",
       "targets": [
@@ -54,8 +61,11 @@
         34.92787397080269
       ]
     }
-  },
-  "pending": [],
+  ],
+  "open": {},
+  "pending": [
+    "SOXLBUSDT paper close: SL | -1.00R | Exit 35.824042"
+  ],
   "report_day": "2026-12-28",
   "seen": {
     "PEPEUSDT:-1": 1798457888797,
