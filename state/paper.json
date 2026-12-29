@@ -157,10 +157,38 @@
       ]
     }
   ],
-  "open": {},
+  "open": {
+    "ADAUSDT": {
+      "atr": 0.0005141359309443167,
+      "entry": 0.1225,
+      "expires": 1798734137647,
+      "hit": 0,
+      "id": "ADAUSDT:-1:1798561337647",
+      "last": 1798561500000,
+      "opened": 1798561337647,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned"
+      ],
+      "reference": 0.1223,
+      "risk": 0.0007712038964164752,
+      "score": 85,
+      "side": -1,
+      "stop": 0.12327120389641648,
+      "symbol": "ADAUSDT",
+      "targets": [
+        0.12172879610358352,
+        0.12095759220716705,
+        0.12018638831075057
+      ]
+    }
+  },
   "pending": [],
   "report_day": "2026-12-29",
   "seen": {
+    "ADAUSDT:-1": 1798561337647,
     "HOMEUSDT:1": 1798549071921,
     "PEPEUSDT:-1": 1798457888797,
     "PUMPUSDT:1": 1798540335277,
