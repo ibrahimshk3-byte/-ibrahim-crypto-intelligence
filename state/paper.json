@@ -155,17 +155,18 @@
         0.547772685731502,
         0.5456090285972528
       ]
-    }
-  ],
-  "open": {
-    "ADAUSDT": {
+    },
+    {
       "atr": 0.0005141359309443167,
+      "closed": 1798564800000,
       "entry": 0.1225,
+      "exit": 0.12327120389641648,
       "expires": 1798734137647,
       "hit": 0,
       "id": "ADAUSDT:-1:1798561337647",
-      "last": 1798564200000,
+      "last": 1798564500000,
       "opened": 1798561337647,
+      "r": -1.0000000000000073,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -176,6 +177,7 @@
       "risk": 0.0007712038964164752,
       "score": 85,
       "side": -1,
+      "status": "SL",
       "stop": 0.12327120389641648,
       "symbol": "ADAUSDT",
       "targets": [
@@ -184,15 +186,101 @@
         0.12018638831075057
       ]
     }
+  ],
+  "open": {
+    "BNBUSDT": {
+      "atr": 1.002334246216059,
+      "entry": 457.5,
+      "expires": 1798739654629,
+      "hit": 0,
+      "id": "BNBUSDT:-1:1798566854629",
+      "last": 1798566900000,
+      "opened": 1798566854629,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "1d trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 457.3,
+      "risk": 1.5035013693240884,
+      "score": 85,
+      "side": -1,
+      "stop": 459.0035013693241,
+      "symbol": "BNBUSDT",
+      "targets": [
+        455.9964986306759,
+        454.49299726135183,
+        452.9894958920277
+      ]
+    },
+    "SOLUSDT": {
+      "atr": 0.1792578927520839,
+      "entry": 59.21,
+      "expires": 1798739654186,
+      "hit": 0,
+      "id": "SOLUSDT:-1:1798566854186",
+      "last": 1798566900000,
+      "opened": 1798566854186,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "1d trend aligned",
+        "MACD momentum rising",
+        "20-bar breakout"
+      ],
+      "reference": 59.21,
+      "risk": 0.26888683912812583,
+      "score": 85,
+      "side": -1,
+      "stop": 59.47888683912813,
+      "symbol": "SOLUSDT",
+      "targets": [
+        58.94111316087187,
+        58.67222632174375,
+        58.40333948261562
+      ]
+    },
+    "XRPUSDT": {
+      "atr": 0.0018421768656658333,
+      "entry": 0.7481,
+      "expires": 1798739652858,
+      "hit": 0,
+      "id": "XRPUSDT:-1:1798566852858",
+      "last": 1798566900000,
+      "opened": 1798566852858,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "MACD momentum rising"
+      ],
+      "reference": 0.7474,
+      "risk": 0.00276326529849875,
+      "score": 90,
+      "side": -1,
+      "stop": 0.7508632652984988,
+      "symbol": "XRPUSDT",
+      "targets": [
+        0.7453367347015012,
+        0.7425734694030025,
+        0.7398102041045037
+      ]
+    }
   },
   "pending": [],
   "report_day": "2026-12-29",
   "seen": {
     "ADAUSDT:-1": 1798561337647,
+    "BNBUSDT:-1": 1798566854629,
     "HOMEUSDT:1": 1798549071921,
     "PEPEUSDT:-1": 1798457888797,
     "PUMPUSDT:1": 1798540335277,
+    "SOLUSDT:-1": 1798566854186,
     "SOXLBUSDT:-1": 1798460961108,
-    "SUIUSDT:-1": 1798552496896
+    "SUIUSDT:-1": 1798552496896,
+    "XRPUSDT:-1": 1798566852858
   }
 }
