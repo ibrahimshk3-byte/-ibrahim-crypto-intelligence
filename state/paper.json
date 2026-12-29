@@ -62,11 +62,41 @@
       ]
     }
   ],
-  "open": {},
+  "open": {
+    "PUMPUSDT": {
+      "atr": 1.635432124012486e-05,
+      "entry": 0.003507,
+      "expires": 1798713135277,
+      "hit": 0,
+      "id": "PUMPUSDT:1:1798540335277",
+      "last": 1798540500000,
+      "opened": 1798540335277,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average",
+        "20-bar breakout"
+      ],
+      "reference": 0.003506,
+      "risk": 2.453148186018729e-05,
+      "score": 90,
+      "side": 1,
+      "stop": 0.003482468518139813,
+      "symbol": "PUMPUSDT",
+      "targets": [
+        0.0035315314818601872,
+        0.003556062963720375,
+        0.003580594445580562
+      ]
+    }
+  },
   "pending": [],
   "report_day": "2026-12-29",
   "seen": {
     "PEPEUSDT:-1": 1798457888797,
+    "PUMPUSDT:1": 1798540335277,
     "SOXLBUSDT:-1": 1798460961108
   }
 }
