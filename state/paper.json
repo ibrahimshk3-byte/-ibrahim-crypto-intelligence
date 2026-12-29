@@ -194,7 +194,7 @@
       "expires": 1798739654629,
       "hit": 1,
       "id": "BNBUSDT:-1:1798566854629",
-      "last": 1798572600000,
+      "last": 1798575300000,
       "opened": 1798566854629,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -221,7 +221,7 @@
       "expires": 1798739654186,
       "hit": 1,
       "id": "SOLUSDT:-1:1798566854186",
-      "last": 1798572600000,
+      "last": 1798575300000,
       "opened": 1798566854186,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -248,7 +248,7 @@
       "expires": 1798739652858,
       "hit": 1,
       "id": "XRPUSDT:-1:1798566852858",
-      "last": 1798572600000,
+      "last": 1798575300000,
       "opened": 1798566852858,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
