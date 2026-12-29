@@ -92,17 +92,18 @@
         0.003556062963720375,
         0.003580594445580562
       ]
-    }
-  ],
-  "open": {
-    "HOMEUSDT": {
+    },
+    {
       "atr": 0.00022260855738593627,
+      "closed": 1798550400000,
       "entry": 0.0141,
+      "exit": 0.013766087163921095,
       "expires": 1798721871921,
       "hit": 0,
       "id": "HOMEUSDT:1:1798549071921",
-      "last": 1798549200000,
+      "last": 1798550100000,
       "opened": 1798549071921,
+      "r": -1.0000000000000002,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -114,12 +115,43 @@
       "risk": 0.0003339128360789044,
       "score": 90,
       "side": 1,
+      "status": "SL",
       "stop": 0.013766087163921095,
       "symbol": "HOMEUSDT",
       "targets": [
         0.014433912836078904,
         0.014767825672157809,
         0.015101738508236713
+      ]
+    }
+  ],
+  "open": {
+    "SUIUSDT": {
+      "atr": 0.001442438089499376,
+      "entry": 0.5521,
+      "expires": 1798725296896,
+      "hit": 0,
+      "id": "SUIUSDT:-1:1798552496896",
+      "last": 1798552500000,
+      "opened": 1798552496896,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 0.5515,
+      "risk": 0.0021636571342490644,
+      "score": 95,
+      "side": -1,
+      "stop": 0.5542636571342491,
+      "symbol": "SUIUSDT",
+      "targets": [
+        0.549936342865751,
+        0.547772685731502,
+        0.5456090285972528
       ]
     }
   },
@@ -129,6 +161,7 @@
     "HOMEUSDT:1": 1798549071921,
     "PEPEUSDT:-1": 1798457888797,
     "PUMPUSDT:1": 1798540335277,
-    "SOXLBUSDT:-1": 1798460961108
+    "SOXLBUSDT:-1": 1798460961108,
+    "SUIUSDT:-1": 1798552496896
   }
 }
