@@ -185,6 +185,68 @@
         0.12095759220716705,
         0.12018638831075057
       ]
+    },
+    {
+      "atr": 0.1792578927520839,
+      "closed": 1798582500000,
+      "entry": 59.21,
+      "exit": 59.47888683912813,
+      "expires": 1798739654186,
+      "hit": 1,
+      "id": "SOLUSDT:-1:1798566854186",
+      "last": 1798582200000,
+      "opened": 1798566854186,
+      "r": -1.0000000000000115,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "1d trend aligned",
+        "MACD momentum rising",
+        "20-bar breakout"
+      ],
+      "reference": 59.21,
+      "risk": 0.26888683912812583,
+      "score": 85,
+      "side": -1,
+      "status": "SL",
+      "stop": 59.47888683912813,
+      "symbol": "SOLUSDT",
+      "targets": [
+        58.94111316087187,
+        58.67222632174375,
+        58.40333948261562
+      ]
+    },
+    {
+      "atr": 0.0018421768656658333,
+      "closed": 1798582500000,
+      "entry": 0.7481,
+      "exit": 0.7508632652984988,
+      "expires": 1798739652858,
+      "hit": 1,
+      "id": "XRPUSDT:-1:1798566852858",
+      "last": 1798582200000,
+      "opened": 1798566852858,
+      "r": -1.0000000000000167,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "MACD momentum rising"
+      ],
+      "reference": 0.7474,
+      "risk": 0.00276326529849875,
+      "score": 90,
+      "side": -1,
+      "status": "SL",
+      "stop": 0.7508632652984988,
+      "symbol": "XRPUSDT",
+      "targets": [
+        0.7453367347015012,
+        0.7425734694030025,
+        0.7398102041045037
+      ]
     }
   ],
   "open": {
@@ -194,7 +256,7 @@
       "expires": 1798739654629,
       "hit": 1,
       "id": "BNBUSDT:-1:1798566854629",
-      "last": 1798580100000,
+      "last": 1798582500000,
       "opened": 1798566854629,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -215,67 +277,13 @@
         452.9894958920277
       ]
     },
-    "SOLUSDT": {
-      "atr": 0.1792578927520839,
-      "entry": 59.21,
-      "expires": 1798739654186,
-      "hit": 1,
-      "id": "SOLUSDT:-1:1798566854186",
-      "last": 1798580100000,
-      "opened": 1798566854186,
-      "reasons": [
-        "5m, 15m, 1h EMA alignment",
-        "5m MACD, RSI and volume confirmation",
-        "1d trend aligned",
-        "MACD momentum rising",
-        "20-bar breakout"
-      ],
-      "reference": 59.21,
-      "risk": 0.26888683912812583,
-      "score": 85,
-      "side": -1,
-      "stop": 59.47888683912813,
-      "symbol": "SOLUSDT",
-      "targets": [
-        58.94111316087187,
-        58.67222632174375,
-        58.40333948261562
-      ]
-    },
-    "XRPUSDT": {
-      "atr": 0.0018421768656658333,
-      "entry": 0.7481,
-      "expires": 1798739652858,
-      "hit": 1,
-      "id": "XRPUSDT:-1:1798566852858",
-      "last": 1798580100000,
-      "opened": 1798566852858,
-      "reasons": [
-        "5m, 15m, 1h EMA alignment",
-        "5m MACD, RSI and volume confirmation",
-        "4h trend aligned",
-        "1d trend aligned",
-        "MACD momentum rising"
-      ],
-      "reference": 0.7474,
-      "risk": 0.00276326529849875,
-      "score": 90,
-      "side": -1,
-      "stop": 0.7508632652984988,
-      "symbol": "XRPUSDT",
-      "targets": [
-        0.7453367347015012,
-        0.7425734694030025,
-        0.7398102041045037
-      ]
-    },
     "ZECUSDT": {
       "atr": 4.493877680256718,
       "entry": 857.7,
       "expires": 1798750846956,
-      "hit": 0,
+      "hit": 2,
       "id": "ZECUSDT:1:1798578046956",
-      "last": 1798580100000,
+      "last": 1798582500000,
       "opened": 1798578046956,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
