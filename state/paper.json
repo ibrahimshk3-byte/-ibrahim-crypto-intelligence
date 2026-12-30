@@ -373,7 +373,36 @@
       ]
     }
   ],
-  "open": {},
+  "open": {
+    "UNIUSDT": {
+      "atr": 0.01710917280606954,
+      "entry": 4.642,
+      "expires": 1798792123258,
+      "hit": 0,
+      "id": "UNIUSDT:1:1798619323258",
+      "last": 1798619400000,
+      "opened": 1798619323258,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average",
+        "20-bar breakout"
+      ],
+      "reference": 4.64,
+      "risk": 0.02566375920910431,
+      "score": 90,
+      "side": 1,
+      "stop": 4.616336240790896,
+      "symbol": "UNIUSDT",
+      "targets": [
+        4.667663759209105,
+        4.693327518418209,
+        4.718991277627313
+      ]
+    }
+  },
   "pending": [],
   "report_day": "2026-12-30",
   "seen": {
@@ -386,6 +415,7 @@
     "SOXLBUSDT:-1": 1798460961108,
     "STRKUSDT:1": 1798598021997,
     "SUIUSDT:-1": 1798552496896,
+    "UNIUSDT:1": 1798619323258,
     "XRPUSDT:-1": 1798566852858,
     "ZECUSDT:1": 1798578046956
   }
