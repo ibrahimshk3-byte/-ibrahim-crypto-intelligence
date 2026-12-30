@@ -591,17 +591,18 @@
         0.12160977961119256,
         0.12266466941678883
       ]
-    }
-  ],
-  "open": {
-    "BANANAUSDT": {
+    },
+    {
       "atr": 0.18450975064160752,
+      "closed": 1798651800000,
       "entry": 5.174,
+      "exit": 4.897235374037589,
       "expires": 1798820699495,
       "hit": 1,
       "id": "BANANAUSDT:1:1798647899495",
-      "last": 1798650600000,
+      "last": 1798651500000,
       "opened": 1798647899495,
+      "r": -1.0000000000000016,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -613,6 +614,7 @@
       "risk": 0.27676462596241125,
       "score": 85,
       "side": 1,
+      "status": "SL",
       "stop": 4.897235374037589,
       "symbol": "BANANAUSDT",
       "targets": [
@@ -621,14 +623,17 @@
         6.004293877887234
       ]
     },
-    "TAOUSDT": {
+    {
       "atr": 1.1703484580935017,
+      "closed": 1798652400000,
       "entry": 152.6,
+      "exit": 154.35552268714025,
       "expires": 1798823549302,
       "hit": 0,
       "id": "TAOUSDT:-1:1798650749302",
-      "last": 1798650900000,
+      "last": 1798652100000,
       "opened": 1798650749302,
+      "r": -1.0000000000000022,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -641,6 +646,7 @@
       "risk": 1.7555226871402527,
       "score": 90,
       "side": -1,
+      "status": "SL",
       "stop": 154.35552268714025,
       "symbol": "TAOUSDT",
       "targets": [
@@ -649,7 +655,8 @@
         147.33343193857922
       ]
     }
-  },
+  ],
+  "open": {},
   "pending": [],
   "report_day": "2026-12-30",
   "seen": {
