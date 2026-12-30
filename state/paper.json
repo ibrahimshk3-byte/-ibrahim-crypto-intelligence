@@ -498,17 +498,18 @@
         0.07109607017074852,
         0.07251410525612279
       ]
-    }
-  ],
-  "open": {
-    "ZECUSDT": {
+    },
+    {
       "atr": 4.765635641519722,
+      "closed": 1798640400000,
       "entry": 946.8,
+      "exit": 968.2453603868387,
       "expires": 1798802889470,
-      "hit": 1,
+      "hit": 3,
       "id": "ZECUSDT:1:1798630089470",
-      "last": 1798638900000,
+      "last": 1798640100000,
       "opened": 1798630089470,
+      "r": 3.0,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -520,6 +521,7 @@
       "risk": 7.1484534622795834,
       "score": 85,
       "side": 1,
+      "status": "TP3",
       "stop": 939.6515465377204,
       "symbol": "ZECUSDT",
       "targets": [
@@ -528,12 +530,42 @@
         968.2453603868387
       ]
     }
+  ],
+  "open": {
+    "DASHUSDT": {
+      "atr": 0.30760349246212304,
+      "entry": 34.24,
+      "expires": 1798814813275,
+      "hit": 0,
+      "id": "DASHUSDT:1:1798642013275",
+      "last": 1798642200000,
+      "opened": 1798642013275,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "MACD momentum rising",
+        "20-bar breakout"
+      ],
+      "reference": 34.3,
+      "risk": 0.46140523869318456,
+      "score": 85,
+      "side": 1,
+      "stop": 33.77859476130682,
+      "symbol": "DASHUSDT",
+      "targets": [
+        34.701405238693184,
+        35.16281047738637,
+        35.624215716079554
+      ]
+    }
   },
   "pending": [],
   "report_day": "2026-12-30",
   "seen": {
     "ADAUSDT:-1": 1798604724551,
     "BNBUSDT:-1": 1798566854629,
+    "DASHUSDT:1": 1798642013275,
     "ETHUSDT:1": 1798630088149,
     "HOMEUSDT:1": 1798549071921,
     "PEPEUSDT:-1": 1798457888797,
