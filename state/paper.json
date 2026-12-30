@@ -405,21 +405,106 @@
       ]
     }
   ],
-  "open": {},
+  "open": {
+    "ETHUSDT": {
+      "atr": 3.2706900255510116,
+      "entry": 1586.48,
+      "expires": 1798802888149,
+      "hit": 0,
+      "id": "ETHUSDT:1:1798630088149",
+      "last": 1798630200000,
+      "opened": 1798630088149,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average",
+        "20-bar breakout"
+      ],
+      "reference": 1586.8,
+      "risk": 4.906035038326517,
+      "score": 90,
+      "side": 1,
+      "stop": 1581.5739649616735,
+      "symbol": "ETHUSDT",
+      "targets": [
+        1591.3860350383266,
+        1596.292070076653,
+        1601.1981051149796
+      ]
+    },
+    "SOLUSDT": {
+      "atr": 0.12449361875625038,
+      "entry": 60.52,
+      "expires": 1798802889911,
+      "hit": 0,
+      "id": "SOLUSDT:1:1798630089911",
+      "last": 1798630200000,
+      "opened": 1798630089911,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 60.5,
+      "risk": 0.18674042813437558,
+      "score": 85,
+      "side": 1,
+      "stop": 60.333259571865625,
+      "symbol": "SOLUSDT",
+      "targets": [
+        60.70674042813438,
+        60.89348085626875,
+        61.08022128440313
+      ]
+    },
+    "ZECUSDT": {
+      "atr": 4.765635641519722,
+      "entry": 946.8,
+      "expires": 1798802889470,
+      "hit": 0,
+      "id": "ZECUSDT:1:1798630089470",
+      "last": 1798630200000,
+      "opened": 1798630089470,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 946.5,
+      "risk": 7.1484534622795834,
+      "score": 85,
+      "side": 1,
+      "stop": 939.6515465377204,
+      "symbol": "ZECUSDT",
+      "targets": [
+        953.9484534622795,
+        961.0969069245591,
+        968.2453603868387
+      ]
+    }
+  },
   "pending": [],
   "report_day": "2026-12-30",
   "seen": {
     "ADAUSDT:-1": 1798604724551,
     "BNBUSDT:-1": 1798566854629,
+    "ETHUSDT:1": 1798630088149,
     "HOMEUSDT:1": 1798549071921,
     "PEPEUSDT:-1": 1798457888797,
     "PUMPUSDT:1": 1798540335277,
     "SOLUSDT:-1": 1798566854186,
+    "SOLUSDT:1": 1798630089911,
     "SOXLBUSDT:-1": 1798460961108,
     "STRKUSDT:1": 1798598021997,
     "SUIUSDT:-1": 1798552496896,
     "UNIUSDT:1": 1798619323258,
     "XRPUSDT:-1": 1798566852858,
-    "ZECUSDT:1": 1798578046956
+    "ZECUSDT:1": 1798630089470
   }
 }
