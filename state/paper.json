@@ -560,17 +560,18 @@
         35.16281047738637,
         35.624215716079554
       ]
-    }
-  ],
-  "open": {
-    "ALGOUSDT": {
+    },
+    {
       "atr": 0.0007032598703975193,
+      "closed": 1798648800000,
       "entry": 0.1195,
+      "exit": 0.11844511019440372,
       "expires": 1798820698172,
       "hit": 0,
       "id": "ALGOUSDT:1:1798647898172",
-      "last": 1798647900000,
+      "last": 1798648500000,
       "opened": 1798647898172,
+      "r": -0.9999999999999949,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -582,6 +583,7 @@
       "risk": 0.001054889805596279,
       "score": 90,
       "side": 1,
+      "status": "SL",
       "stop": 0.11844511019440372,
       "symbol": "ALGOUSDT",
       "targets": [
@@ -589,14 +591,16 @@
         0.12160977961119256,
         0.12266466941678883
       ]
-    },
+    }
+  ],
+  "open": {
     "BANANAUSDT": {
       "atr": 0.18450975064160752,
       "entry": 5.174,
       "expires": 1798820699495,
-      "hit": 0,
+      "hit": 1,
       "id": "BANANAUSDT:1:1798647899495",
-      "last": 1798647900000,
+      "last": 1798650600000,
       "opened": 1798647899495,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -615,6 +619,34 @@
         5.450764625962412,
         5.727529251924823,
         6.004293877887234
+      ]
+    },
+    "TAOUSDT": {
+      "atr": 1.1703484580935017,
+      "entry": 152.6,
+      "expires": 1798823549302,
+      "hit": 0,
+      "id": "TAOUSDT:-1:1798650749302",
+      "last": 1798650900000,
+      "opened": 1798650749302,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average",
+        "20-bar breakout"
+      ],
+      "reference": 152.8,
+      "risk": 1.7555226871402527,
+      "score": 90,
+      "side": -1,
+      "stop": 154.35552268714025,
+      "symbol": "TAOUSDT",
+      "targets": [
+        150.84447731285974,
+        149.08895462571948,
+        147.33343193857922
       ]
     }
   },
@@ -635,6 +667,7 @@
     "SOXLBUSDT:-1": 1798460961108,
     "STRKUSDT:1": 1798635614031,
     "SUIUSDT:-1": 1798552496896,
+    "TAOUSDT:-1": 1798650749302,
     "UNIUSDT:1": 1798619323258,
     "XRPUSDT:-1": 1798566852858,
     "ZECUSDT:1": 1798630089470
