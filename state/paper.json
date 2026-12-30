@@ -726,7 +726,7 @@
       "expires": 1798841835981,
       "hit": 0,
       "id": "NEARUSDT:1:1798669035981",
-      "last": 1798671300000,
+      "last": 1798673100000,
       "opened": 1798669035981,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -754,7 +754,7 @@
       "expires": 1798841834834,
       "hit": 0,
       "id": "ZECUSDT:1:1798669034834",
-      "last": 1798671300000,
+      "last": 1798673100000,
       "opened": 1798669034834,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
