@@ -685,6 +685,38 @@
         0.7372865474306964,
         0.7351798211460446
       ]
+    },
+    {
+      "atr": 0.0002739379409654467,
+      "closed": 1798671000000,
+      "entry": 0.2874,
+      "exit": 0.2869890930885518,
+      "expires": 1798841836779,
+      "hit": 0,
+      "id": "TRXUSDT:1:1798669036779",
+      "last": 1798670700000,
+      "opened": 1798669036779,
+      "r": -1.0000000000000324,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average",
+        "20-bar breakout"
+      ],
+      "reference": 0.2875,
+      "risk": 0.00041090691144817003,
+      "score": 90,
+      "side": 1,
+      "status": "SL",
+      "stop": 0.2869890930885518,
+      "symbol": "TRXUSDT",
+      "targets": [
+        0.28781090691144817,
+        0.28822181382289636,
+        0.2886327207343445
+      ]
     }
   ],
   "open": {
@@ -694,7 +726,7 @@
       "expires": 1798841835981,
       "hit": 0,
       "id": "NEARUSDT:1:1798669035981",
-      "last": 1798669200000,
+      "last": 1798671300000,
       "opened": 1798669035981,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -716,41 +748,13 @@
         2.663675069838495
       ]
     },
-    "TRXUSDT": {
-      "atr": 0.0002739379409654467,
-      "entry": 0.2874,
-      "expires": 1798841836779,
-      "hit": 0,
-      "id": "TRXUSDT:1:1798669036779",
-      "last": 1798669200000,
-      "opened": 1798669036779,
-      "reasons": [
-        "5m, 15m, 1h EMA alignment",
-        "5m MACD, RSI and volume confirmation",
-        "4h trend aligned",
-        "MACD momentum rising",
-        "Volume \u2265 2x average",
-        "20-bar breakout"
-      ],
-      "reference": 0.2875,
-      "risk": 0.00041090691144817003,
-      "score": 90,
-      "side": 1,
-      "stop": 0.2869890930885518,
-      "symbol": "TRXUSDT",
-      "targets": [
-        0.28781090691144817,
-        0.28822181382289636,
-        0.2886327207343445
-      ]
-    },
     "ZECUSDT": {
       "atr": 7.412016093841842,
       "entry": 984.1,
       "expires": 1798841834834,
       "hit": 0,
       "id": "ZECUSDT:1:1798669034834",
-      "last": 1798669200000,
+      "last": 1798671300000,
       "opened": 1798669034834,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
