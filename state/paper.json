@@ -562,11 +562,68 @@
       ]
     }
   ],
-  "open": {},
+  "open": {
+    "ALGOUSDT": {
+      "atr": 0.0007032598703975193,
+      "entry": 0.1195,
+      "expires": 1798820698172,
+      "hit": 0,
+      "id": "ALGOUSDT:1:1798647898172",
+      "last": 1798647900000,
+      "opened": 1798647898172,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "MACD momentum rising"
+      ],
+      "reference": 0.1196,
+      "risk": 0.001054889805596279,
+      "score": 90,
+      "side": 1,
+      "stop": 0.11844511019440372,
+      "symbol": "ALGOUSDT",
+      "targets": [
+        0.12055488980559627,
+        0.12160977961119256,
+        0.12266466941678883
+      ]
+    },
+    "BANANAUSDT": {
+      "atr": 0.18450975064160752,
+      "entry": 5.174,
+      "expires": 1798820699495,
+      "hit": 0,
+      "id": "BANANAUSDT:1:1798647899495",
+      "last": 1798647900000,
+      "opened": 1798647899495,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 5.176,
+      "risk": 0.27676462596241125,
+      "score": 85,
+      "side": 1,
+      "stop": 4.897235374037589,
+      "symbol": "BANANAUSDT",
+      "targets": [
+        5.450764625962412,
+        5.727529251924823,
+        6.004293877887234
+      ]
+    }
+  },
   "pending": [],
   "report_day": "2026-12-30",
   "seen": {
     "ADAUSDT:-1": 1798604724551,
+    "ALGOUSDT:1": 1798647898172,
+    "BANANAUSDT:1": 1798647899495,
     "BNBUSDT:-1": 1798566854629,
     "DASHUSDT:1": 1798642013275,
     "ETHUSDT:1": 1798630088149,
