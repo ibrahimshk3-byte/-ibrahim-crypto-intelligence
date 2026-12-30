@@ -687,7 +687,92 @@
       ]
     }
   ],
-  "open": {},
+  "open": {
+    "NEARUSDT": {
+      "atr": 0.020372237741887782,
+      "entry": 2.572,
+      "expires": 1798841835981,
+      "hit": 0,
+      "id": "NEARUSDT:1:1798669035981",
+      "last": 1798669200000,
+      "opened": 1798669035981,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average",
+        "20-bar breakout"
+      ],
+      "reference": 2.567,
+      "risk": 0.030558356612831673,
+      "score": 90,
+      "side": 1,
+      "stop": 2.5414416433871683,
+      "symbol": "NEARUSDT",
+      "targets": [
+        2.602558356612832,
+        2.633116713225663,
+        2.663675069838495
+      ]
+    },
+    "TRXUSDT": {
+      "atr": 0.0002739379409654467,
+      "entry": 0.2874,
+      "expires": 1798841836779,
+      "hit": 0,
+      "id": "TRXUSDT:1:1798669036779",
+      "last": 1798669200000,
+      "opened": 1798669036779,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average",
+        "20-bar breakout"
+      ],
+      "reference": 0.2875,
+      "risk": 0.00041090691144817003,
+      "score": 90,
+      "side": 1,
+      "stop": 0.2869890930885518,
+      "symbol": "TRXUSDT",
+      "targets": [
+        0.28781090691144817,
+        0.28822181382289636,
+        0.2886327207343445
+      ]
+    },
+    "ZECUSDT": {
+      "atr": 7.412016093841842,
+      "entry": 984.1,
+      "expires": 1798841834834,
+      "hit": 0,
+      "id": "ZECUSDT:1:1798669034834",
+      "last": 1798669200000,
+      "opened": 1798669034834,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average",
+        "20-bar breakout"
+      ],
+      "reference": 984.1,
+      "risk": 11.118024140762763,
+      "score": 90,
+      "side": 1,
+      "stop": 972.9819758592373,
+      "symbol": "ZECUSDT",
+      "targets": [
+        995.2180241407627,
+        1006.3360482815256,
+        1017.4540724222883
+      ]
+    }
+  },
   "pending": [],
   "report_day": "2026-12-30",
   "seen": {
@@ -698,6 +783,7 @@
     "DASHUSDT:1": 1798642013275,
     "ETHUSDT:1": 1798630088149,
     "HOMEUSDT:1": 1798549071921,
+    "NEARUSDT:1": 1798669035981,
     "PEPEUSDT:-1": 1798457888797,
     "PUMPUSDT:1": 1798540335277,
     "SOLUSDT:-1": 1798566854186,
@@ -706,8 +792,9 @@
     "STRKUSDT:1": 1798635614031,
     "SUIUSDT:-1": 1798552496896,
     "TAOUSDT:-1": 1798650749302,
+    "TRXUSDT:1": 1798669036779,
     "UNIUSDT:1": 1798619323258,
     "XRPUSDT:-1": 1798664253635,
-    "ZECUSDT:1": 1798630089470
+    "ZECUSDT:1": 1798669034834
   }
 }
