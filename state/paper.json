@@ -311,7 +311,36 @@
       ]
     }
   ],
-  "open": {},
+  "open": {
+    "STRKUSDT": {
+      "atr": 0.0005947103368917985,
+      "entry": 0.06279,
+      "expires": 1798770821997,
+      "hit": 0,
+      "id": "STRKUSDT:1:1798598021997",
+      "last": 1798598100000,
+      "opened": 1798598021997,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 0.06254,
+      "risk": 0.0008920655053376977,
+      "score": 95,
+      "side": 1,
+      "stop": 0.0618979344946623,
+      "symbol": "STRKUSDT",
+      "targets": [
+        0.0636820655053377,
+        0.0645741310106754,
+        0.0654661965160131
+      ]
+    }
+  },
   "pending": [],
   "report_day": "2026-12-30",
   "seen": {
@@ -322,6 +351,7 @@
     "PUMPUSDT:1": 1798540335277,
     "SOLUSDT:-1": 1798566854186,
     "SOXLBUSDT:-1": 1798460961108,
+    "STRKUSDT:1": 1798598021997,
     "SUIUSDT:-1": 1798552496896,
     "XRPUSDT:-1": 1798566852858,
     "ZECUSDT:1": 1798578046956
