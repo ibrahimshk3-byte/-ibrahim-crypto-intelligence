@@ -469,13 +469,41 @@
     }
   ],
   "open": {
+    "STRKUSDT": {
+      "atr": 0.0009453567235828419,
+      "entry": 0.06826,
+      "expires": 1798808414031,
+      "hit": 0,
+      "id": "STRKUSDT:1:1798635614031",
+      "last": 1798635900000,
+      "opened": 1798635614031,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 0.06804,
+      "risk": 0.001418035085374263,
+      "score": 95,
+      "side": 1,
+      "stop": 0.06684196491462574,
+      "symbol": "STRKUSDT",
+      "targets": [
+        0.06967803508537426,
+        0.07109607017074852,
+        0.07251410525612279
+      ]
+    },
     "ZECUSDT": {
       "atr": 4.765635641519722,
       "entry": 946.8,
       "expires": 1798802889470,
-      "hit": 0,
+      "hit": 1,
       "id": "ZECUSDT:1:1798630089470",
-      "last": 1798632300000,
+      "last": 1798635300000,
       "opened": 1798630089470,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -509,7 +537,7 @@
     "SOLUSDT:-1": 1798566854186,
     "SOLUSDT:1": 1798630089911,
     "SOXLBUSDT:-1": 1798460961108,
-    "STRKUSDT:1": 1798598021997,
+    "STRKUSDT:1": 1798635614031,
     "SUIUSDT:-1": 1798552496896,
     "UNIUSDT:1": 1798619323258,
     "XRPUSDT:-1": 1798566852858,
