@@ -656,7 +656,35 @@
       ]
     }
   ],
-  "open": {},
+  "open": {
+    "XRPUSDT": {
+      "atr": 0.0014044841897678743,
+      "entry": 0.7415,
+      "expires": 1798837053635,
+      "hit": 0,
+      "id": "XRPUSDT:-1:1798664253635",
+      "last": 1798664400000,
+      "opened": 1798664253635,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "MACD momentum rising"
+      ],
+      "reference": 0.7415,
+      "risk": 0.0021067262846518114,
+      "score": 90,
+      "side": -1,
+      "stop": 0.7436067262846519,
+      "symbol": "XRPUSDT",
+      "targets": [
+        0.7393932737153482,
+        0.7372865474306964,
+        0.7351798211460446
+      ]
+    }
+  },
   "pending": [],
   "report_day": "2026-12-30",
   "seen": {
@@ -676,7 +704,7 @@
     "SUIUSDT:-1": 1798552496896,
     "TAOUSDT:-1": 1798650749302,
     "UNIUSDT:1": 1798619323258,
-    "XRPUSDT:-1": 1798566852858,
+    "XRPUSDT:-1": 1798664253635,
     "ZECUSDT:1": 1798630089470
   }
 }
