@@ -10,9 +10,45 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Test Kraken Futures API
+      - name: Verify Futures Market Data
         run: |
-          curl --fail --silent --show-error --max-time 30 \
-            https://futures.kraken.com/derivatives/api/v3/tickers \
-            -o market.json
+          python3 - <<'PY'
+          import urllib.request
+          import json
+          import time
+
+          root = "https://futures.kraken.com"
+
+          def get(path):
+              with urllib.request.urlopen(root + path, timeout=30) as r:
+                  return json.load(r)
+
+          tickers = get("/derivatives/api/v3/tickers")["tickers"]
+          print("Ticker connection: SUCCESS")
+
+          contracts = {t["symbol"].upper(): t for t in tickers}
+          for coin in "BTC ETH SOL BNB XRP ADA LINK AVAX LTC SUI".split():
+              names = ["PF_" + coin + "USD"]
+              if coin == "BTC":
+                  names.append("PF_XBTUSD")
+              symbol = next((s for s in names if s in contracts), None)
+              print(coin, symbol or "NOT FOUND")
+
+          btc = next(s for s in ["PF_BTCUSD", "PF_XBTUSD"] if s in contracts)
+
+          for tf in ["5m", "15m", "1h", "4h", "1d"]:
+              d = get(f"/api/charts/v1/trade/{btc}/{tf}?count=220")
+              rows = d["candles"]
+              assert rows
+              print(tf, "Candles:", len(rows))
+
+          f = get(f"/derivatives/api/v3/historicalfundingrates?symbol={btc}")
+          assert f["rates"]
+          print("Funding records:", len(f["rates"]))
+          print("Funding sample:", f["rates"][-1])
+
+          since = int(time.time()) - 86400
+          oi = get(f"/api/charts/v1/analytics/{btc}/open-interest?since={since}&interval=3600")
+          print("Open interest response:", json.dumps(oi)[:3000])
+          PY
           python3 -c "import json; d=json.load(open('market.json')); assert d.get('tickers'); print('Futures API connected. Tickers:', len(d['tickers']))"
