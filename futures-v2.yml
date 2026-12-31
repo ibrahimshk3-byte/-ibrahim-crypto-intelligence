@@ -1,0 +1,62 @@
+name: Ibrahim Futures V2 (Paper)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Backtest first; dry-run tests market API'
+        type: choice
+        options: [backtest, dry-run, test-telegram, scan]
+        default: backtest
+      symbols:
+        description: 'Backtest symbols (1–5, comma separated)'
+        type: string
+        default: 'BTCUSDT,ETHUSDT,SOLUSDT'
+      days:
+        description: 'Backtest days (2–21)'
+        type: string
+        default: '14'
+  schedule:
+    - cron: '3-58/5 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: crypto-scan-state
+  cancel-in-progress: false
+jobs:
+  futures:
+    if: ${{ github.event_name != 'schedule' || vars.V2_ENABLE_SCAN == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Test code
+        run: python3 -m unittest test_futures_v2 -v
+      - name: Run V2
+        env:
+          MODE: ${{ inputs.mode || 'scan' }}
+          SYMBOLS: ${{ inputs.symbols || 'BTCUSDT,ETHUSDT,SOLUSDT' }}
+          DAYS: ${{ inputs.days || '14' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 futures_v2.py "$MODE" --symbols "$SYMBOLS" --days "$DAYS"
+      - name: Save separate paper state
+        if: ${{ always() && (github.event_name == 'schedule' || inputs.mode == 'scan') }}
+        run: |
+          if [ -f state/futures_v2.json ]; then
+            git config user.name "crypto-bot"
+            git config user.email "crypto-bot@users.noreply.github.com"
+            git add state/futures_v2.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Update V2 paper state"
+              git push
+            fi
+          fi
+      - name: Downloadable backtest results
+        if: ${{ inputs.mode == 'backtest' && success() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: futures-backtest-results
+          path: futures-backtest-results.json
+          retention-days: 3

@@ -1,0 +1,6 @@
+BTCUSDT first_half V1 {"started": 5, "closed": 5, "gross_positive": 0, "est_net_positive": 0, "gross_r": -5.0, "est_net_r": -6.6309, "avg_est_net_r": -1.3262, "est_net_drawdown_r": 6.6309, "open_at_end": false, "reasons": {"baseline technical rules": 1905}}
+BTCUSDT first_half V2 {"started": 2, "closed": 2, "gross_positive": 1, "est_net_positive": 1, "gross_r": 2.0, "est_net_r": 1.2638, "avg_est_net_r": 0.6319, "est_net_drawdown_r": 1.4405, "open_at_end": false, "reasons": {"trend mismatch": 1802, "entry/stop/room": 2, "RSI": 27, "momentum/volume": 99, "no confirmed retest": 18}}
+BTCUSDT second_half V1 {"started": 10, "closed": 10, "gross_positive": 5, "est_net_positive": 5, "gross_r": 10.0, "est_net_r": 6.2022, "avg_est_net_r": 0.6202, "est_net_drawdown_r": 2.6615, "open_at_end": false, "reasons": {"baseline technical rules": 1887}}
+BTCUSDT second_half V2 {"started": 2, "closed": 2, "gross_positive": 1, "est_net_positive": 1, "gross_r": 2.0, "est_net_r": 1.5398, "avg_est_net_r": 0.7699, "est_net_drawdown_r": 1.2319, "open_at_end": false, "reasons": {"no confirmed retest": 55, "momentum/volume": 292, "RSI": 83, "trend mismatch": 1521, "falling open interest": 1, "entry/stop/room": 1}}
+
+14-day multi-symbol run stopped after BTC completed both halves; ETH and SOL not completed. BTC results are a small sample, not validation of profitability.

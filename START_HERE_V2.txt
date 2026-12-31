@@ -1,0 +1,65 @@
+IBRAHIM CRYPTO INTELLIGENCE — FUTURES V2 (PAPER)
+Upgrade for your existing GitHub repository. Do not create a new Telegram bot.
+
+STEP 1 (mobile) — Extract package. Upload ONLY futures_v2.py and test_futures_v2.py
+to the existing repository ROOT via Add file > Upload files > Commit changes.
+Keep original bot.py and config.json unchanged. They provide shared helpers.
+STEP 2 — Create new file .github/workflows/futures-v2.yml (exact name).
+Copy all text from the supplied futures-v2.yml into the GitHub editor and commit.
+The ZIP's YAML is at root to help mobile extraction; don't upload it to root.
+STEP 3 — Actions > Ibrahim Futures V2 (Paper) > Run workflow.
+Choose backtest, BTCUSDT,ETHUSDT,SOLUSDT, 14 days. Run.
+Open the job log and download futures-backtest-results artifact (within 3 days).
+Share the results, including both first_half and second_half. No new secrets.
+STEP 4 — Run dry-run (does not send Telegram or save paper data). Confirm Futures
+API access, universe count and diagnostics. Then test-telegram if desired.
+STEP 5 — Only AFTER reviewing sufficient backtests and paper results:
+manual scan generates paper alerts. To allow scheduled scans, in Settings >
+Secrets and variables > Actions > Variables add repository VARIABLE
+V2_ENABLE_SCAN = true (not a secret). Absent/false = scheduled job skipped.
+To stop the V2 workflow, delete that variable or disable workflow.
+V1 remains separate; do not disable it until any open V1 paper signals are
+tracked or you explicitly accept abandoning them. V1 and V2 alerts are labeled.
+No real order execution or Binance account API keys.
+
+DESIGN CHANGES
+- USDT-margined perpetual contract candles, up to 50 by 24h quote volume within
+  explicit crypto allowlist; $5M minimum, excludes non-crypto contracts by list.
+- 5m/15m/1h/4h EMA confirmation, daily trend bonus, BTC 1h/4h trend filter.
+- Closed 5m breakout and retest, RSI/MACD/volume, 1.5–3 ATR structural stop,
+  nearby 1h support/resistance room filter; last settled funding and rising or
+  flat open interest over ~1h. OI uses deliberately delayed samples (15m lag).
+  Missing/stale derivative data means no V2 entry.
+- 24h paper expiry, TP1/2 markers and full simulated exit at TP3/SL/expiry.
+  No transfers, real positions, leverage or Binance trading permissions.
+- Separate state/futures_v2.json; public repo means paper state/logs visible.
+  Same secret names as V1. Telegram token never saved in state.
+- 0.12% assumed combined fee/slippage cost allowance per round trip, NOT
+  Binance's actual fees. Gross and estimated net R; funding cashflows, spread,
+  mark-price liquidation/stop execution, taxes and real fills are NOT modeled.
+  R means original stop-distance risk. Stops use conservative same-bar priority.
+- V1-vs-V2 comparison uses same Futures candles, common 24h expiry and cost,
+  next-bar open entry, drift filter and cooldown: V1 technical rules proxy,
+  NOT original spot bot's exact historical results. Both halves independent,
+  no historical top-50 ranking or multi-symbol portfolio limits. Excludes
+  unresolved trades from realized stats. No tuning, no proven performance.
+- Backtest range 2–21 days (historical OI retention limitation); 1–5 symbols
+  per run. Use separate later periods and larger samples; never interpret
+  a zero-signal run or small positive sample as proof. API errors fail rather
+  than substituting spot prices.
+- In live scans entry is observed ticker, tracking starts next full 5m bar
+  (partial entry bar not tracked); schedule gaps cause missed opportunities.
+  Backtest enters next bar at open; this differs from live timing.
+- V2 is deliberately stricter, may issue fewer or zero signals. Score is rule
+  agreement, NOT win probability. No guarantee better results.
+- GitHub public standard runners generally free, schedules can be delayed or
+  dropped (5m minimum), inactivity disables scheduling. API/geographic limits
+  may block Futures endpoints on hosted runners; do not bypass restrictions.
+  Keep paid services disabled and respect providers' access restrictions.
+- V1 code is reused from the original ZIP; if you modified its functions, test
+  compatibility. The ZIP includes only upgrades, not a standalone new bot.
+
+References:
+https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data
+https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule
+https://docs.github.com/en/actions/concepts/billing-and-usage

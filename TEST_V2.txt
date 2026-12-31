@@ -1,0 +1,20 @@
+test_api_block (test_futures_v2.V2Tests.test_api_block) ... ok
+test_context_asof (test_futures_v2.V2Tests.test_context_asof) ... ok
+test_context_filter (test_futures_v2.V2Tests.test_context_filter) ... ok
+test_decimal (test_futures_v2.V2Tests.test_decimal) ... ok
+test_diagnostic_gate (test_futures_v2.V2Tests.test_diagnostic_gate) ... ok
+test_metrics_empty (test_futures_v2.V2Tests.test_metrics_empty) ... ok
+test_no_lookahead (test_futures_v2.V2Tests.test_no_lookahead) ... ok
+test_retest (test_futures_v2.V2Tests.test_retest) ... ok
+test_short_stop (test_futures_v2.V2Tests.test_short_stop) ... ok
+test_simulator_next_bar_entry (test_futures_v2.V2Tests.test_simulator_next_bar_entry) ... ok
+test_stop_first_and_net (test_futures_v2.V2Tests.test_stop_first_and_net) ... ok
+test_structural_stop (test_futures_v2.V2Tests.test_structural_stop) ... ok
+test_universe (test_futures_v2.V2Tests.test_universe) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.003s
+
+OK
+
+Futures public ping HTTP 200. Small BTC kline, funding and OI fetches returned HTTP 200. Both workflow YAML and Python syntax parsed. BTC 2-day historical smoke simulation succeeded; see BTC_2_DAY_SMOKE_RESULTS.json. No V2 signals in that period. Hosted workflow is not verified.

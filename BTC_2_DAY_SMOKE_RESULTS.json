@@ -1,0 +1,73 @@
+{
+  "start": "2026-12-29 02:25 UTC",
+  "split": "2026-12-30 02:25 UTC",
+  "end": "2026-12-31 02:25 UTC",
+  "cost_allowance": 0.0012,
+  "notes": "Two disjoint halves, same historical futures bars; fixed rules, no tuning. V1 is a futures-data proxy using old technical rules, not actual spot V1; common entry drift, 24h expiry, cost and cooldown. Funding used for V2 gate but cashflows/liquidation not modeled. Independent symbol trades, no portfolio limits. No current/news lookahead. No profitability guarantee.",
+  "symbols": {
+    "BTCUSDT": {
+      "first_half": {
+        "V1": {
+          "started": 0,
+          "closed": 0,
+          "gross_positive": 0,
+          "est_net_positive": 0,
+          "gross_r": 0,
+          "est_net_r": 0,
+          "avg_est_net_r": null,
+          "est_net_drawdown_r": 0,
+          "open_at_end": false,
+          "reasons": {
+            "baseline technical rules": 288
+          }
+        },
+        "V2": {
+          "started": 0,
+          "closed": 0,
+          "gross_positive": 0,
+          "est_net_positive": 0,
+          "gross_r": 0,
+          "est_net_r": 0,
+          "avg_est_net_r": null,
+          "est_net_drawdown_r": 0,
+          "open_at_end": false,
+          "reasons": {
+            "trend mismatch": 288
+          }
+        }
+      },
+      "second_half": {
+        "V1": {
+          "started": 2,
+          "closed": 2,
+          "gross_positive": 1,
+          "est_net_positive": 1,
+          "gross_r": 2.0,
+          "est_net_r": 1.4804,
+          "avg_est_net_r": 0.7402,
+          "est_net_drawdown_r": 1.3176,
+          "open_at_end": false,
+          "reasons": {
+            "baseline technical rules": 278
+          }
+        },
+        "V2": {
+          "started": 0,
+          "closed": 0,
+          "gross_positive": 0,
+          "est_net_positive": 0,
+          "gross_r": 0,
+          "est_net_r": 0,
+          "avg_est_net_r": null,
+          "est_net_drawdown_r": 0,
+          "open_at_end": false,
+          "reasons": {
+            "trend mismatch": 262,
+            "RSI": 15,
+            "momentum/volume": 11
+          }
+        }
+      }
+    }
+  }
+}
