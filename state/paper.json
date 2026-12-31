@@ -847,13 +847,40 @@
     }
   ],
   "open": {
+    "SNDKBUSDT": {
+      "atr": 0.13086506397161188,
+      "entry": 85.11,
+      "expires": 1798892774744,
+      "hit": 0,
+      "id": "SNDKBUSDT:-1:1798719974744",
+      "last": 1798720200000,
+      "opened": 1798719974744,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 85.12,
+      "risk": 0.1962975959574178,
+      "score": 90,
+      "side": -1,
+      "stop": 85.30629759595742,
+      "symbol": "SNDKBUSDT",
+      "targets": [
+        84.91370240404258,
+        84.71740480808516,
+        84.52110721212775
+      ]
+    },
     "SOLUSDT": {
       "atr": 0.12608029946564753,
       "entry": 61.26,
       "expires": 1798890033632,
-      "hit": 0,
+      "hit": 1,
       "id": "SOLUSDT:1:1798717233632",
-      "last": 1798717500000,
+      "last": 1798719900000,
       "opened": 1798717233632,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -874,6 +901,33 @@
         61.638240898396944,
         61.827361347595414
       ]
+    },
+    "SOXLBUSDT": {
+      "atr": 0.1229464708732487,
+      "entry": 34.35,
+      "expires": 1798892773607,
+      "hit": 0,
+      "id": "SOXLBUSDT:-1:1798719973607",
+      "last": 1798720200000,
+      "opened": 1798719973607,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 34.39,
+      "risk": 0.18441970630987303,
+      "score": 90,
+      "side": -1,
+      "stop": 34.534419706309876,
+      "symbol": "SOXLBUSDT",
+      "targets": [
+        34.16558029369013,
+        33.98116058738025,
+        33.796740881070384
+      ]
     }
   },
   "pending": [],
@@ -889,9 +943,10 @@
     "NEARUSDT:1": 1798669035981,
     "PEPEUSDT:-1": 1798457888797,
     "PUMPUSDT:1": 1798540335277,
+    "SNDKBUSDT:-1": 1798719974744,
     "SOLUSDT:-1": 1798566854186,
     "SOLUSDT:1": 1798717233632,
-    "SOXLBUSDT:-1": 1798460961108,
+    "SOXLBUSDT:-1": 1798719973607,
     "STRKUSDT:1": 1798635614031,
     "SUIUSDT:-1": 1798552496896,
     "TAOUSDT:-1": 1798709063331,
