@@ -42,7 +42,7 @@ jobs:
               assert rows
               print(tf, "Candles:", len(rows))
 
-          f = get(f"/derivatives/api/v3/historicalfundingrates?symbol={btc}")
+          f = get(f"/derivatives/api/v3/historical-funding-rates?symbol={btc}")
           assert f["rates"]
           print("Funding records:", len(f["rates"]))
           print("Funding sample:", f["rates"][-1])
