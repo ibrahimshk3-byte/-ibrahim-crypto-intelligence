@@ -972,13 +972,40 @@
     }
   ],
   "open": {
+    "SUIUSDT": {
+      "atr": 0.0014784719298518054,
+      "entry": 0.5486,
+      "expires": 1798934005855,
+      "hit": 0,
+      "id": "SUIUSDT:-1:1798761205855",
+      "last": 1798761300000,
+      "opened": 1798761205855,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 0.548,
+      "risk": 0.0022177078947777083,
+      "score": 90,
+      "side": -1,
+      "stop": 0.5508177078947777,
+      "symbol": "SUIUSDT",
+      "targets": [
+        0.5463822921052223,
+        0.5441645842104446,
+        0.5419468763156668
+      ]
+    },
     "XRPUSDT": {
       "atr": 0.0029461535785140314,
       "entry": 0.7442,
       "expires": 1798905586009,
       "hit": 2,
       "id": "XRPUSDT:-1:1798732786009",
-      "last": 1798758900000,
+      "last": 1798761000000,
       "opened": 1798732786009,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -1019,7 +1046,7 @@
     "SOLUSDT:1": 1798717233632,
     "SOXLBUSDT:-1": 1798719973607,
     "STRKUSDT:1": 1798635614031,
-    "SUIUSDT:-1": 1798552496896,
+    "SUIUSDT:-1": 1798761205855,
     "TAOUSDT:-1": 1798709063331,
     "TRXUSDT:1": 1798669036779,
     "UNIUSDT:1": 1798619323258,
