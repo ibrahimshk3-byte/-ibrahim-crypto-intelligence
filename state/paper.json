@@ -844,17 +844,18 @@
         151.0524174856501,
         150.02862622847516
       ]
-    }
-  ],
-  "open": {
-    "SNDKBUSDT": {
+    },
+    {
       "atr": 0.13086506397161188,
+      "closed": 1798723200000,
       "entry": 85.11,
+      "exit": 84.52110721212775,
       "expires": 1798892774744,
-      "hit": 0,
+      "hit": 3,
       "id": "SNDKBUSDT:-1:1798719974744",
-      "last": 1798720200000,
+      "last": 1798722900000,
       "opened": 1798719974744,
+      "r": 3.0,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -866,6 +867,7 @@
       "risk": 0.1962975959574178,
       "score": 90,
       "side": -1,
+      "status": "TP3",
       "stop": 85.30629759595742,
       "symbol": "SNDKBUSDT",
       "targets": [
@@ -874,14 +876,17 @@
         84.52110721212775
       ]
     },
-    "SOLUSDT": {
+    {
       "atr": 0.12608029946564753,
+      "closed": 1798720500000,
       "entry": 61.26,
+      "exit": 61.827361347595414,
       "expires": 1798890033632,
-      "hit": 1,
+      "hit": 3,
       "id": "SOLUSDT:1:1798717233632",
-      "last": 1798719900000,
+      "last": 1798720200000,
       "opened": 1798717233632,
+      "r": 3.0,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -894,6 +899,7 @@
       "risk": 0.1891204491984713,
       "score": 90,
       "side": 1,
+      "status": "TP3",
       "stop": 61.07087955080153,
       "symbol": "SOLUSDT",
       "targets": [
@@ -901,14 +907,16 @@
         61.638240898396944,
         61.827361347595414
       ]
-    },
+    }
+  ],
+  "open": {
     "SOXLBUSDT": {
       "atr": 0.1229464708732487,
       "entry": 34.35,
       "expires": 1798892773607,
-      "hit": 0,
+      "hit": 2,
       "id": "SOXLBUSDT:-1:1798719973607",
-      "last": 1798720200000,
+      "last": 1798723500000,
       "opened": 1798719973607,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
