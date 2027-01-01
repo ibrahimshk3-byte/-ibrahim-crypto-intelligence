@@ -1191,17 +1191,18 @@
         0.08332435032178355,
         0.08438152548267533
       ]
-    }
-  ],
-  "open": {
-    "ENAUSDT": {
+    },
+    {
       "atr": 0.0008779152701805362,
+      "closed": 1798827300000,
       "entry": 0.1311,
+      "exit": 0.1297831270947292,
       "expires": 1798996959362,
       "hit": 0,
       "id": "ENAUSDT:1:1798824159362",
-      "last": 1798826100000,
+      "last": 1798827000000,
       "opened": 1798824159362,
+      "r": -0.9999999999999963,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -1213,6 +1214,7 @@
       "risk": 0.0013168729052708042,
       "score": 85,
       "side": 1,
+      "status": "SL",
       "stop": 0.1297831270947292,
       "symbol": "ENAUSDT",
       "targets": [
@@ -1221,14 +1223,17 @@
         0.13505061871581242
       ]
     },
-    "NEARUSDT": {
+    {
       "atr": 0.015706249711042643,
+      "closed": 1798827000000,
       "entry": 2.72,
+      "exit": 2.696440625433436,
       "expires": 1798996958192,
       "hit": 1,
       "id": "NEARUSDT:1:1798824158192",
-      "last": 1798826100000,
+      "last": 1798826700000,
       "opened": 1798824158192,
+      "r": -1.0000000000000056,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -1240,6 +1245,7 @@
       "risk": 0.023559374566563963,
       "score": 85,
       "side": 1,
+      "status": "SL",
       "stop": 2.696440625433436,
       "symbol": "NEARUSDT",
       "targets": [
@@ -1247,14 +1253,42 @@
         2.767118749133128,
         2.790678123699692
       ]
+    }
+  ],
+  "open": {
+    "DOGEUSDT": {
+      "atr": 0.00010143188407366724,
+      "entry": 0.04618,
+      "expires": 1799001211265,
+      "hit": 0,
+      "id": "DOGEUSDT:-1:1798828411265",
+      "last": 1798828500000,
+      "opened": 1798828411265,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned"
+      ],
+      "reference": 0.0462,
+      "risk": 0.00015214782611050085,
+      "score": 85,
+      "side": -1,
+      "stop": 0.0463321478261105,
+      "symbol": "DOGEUSDT",
+      "targets": [
+        0.0460278521738895,
+        0.045875704347778996,
+        0.0457235565216685
+      ]
     },
     "WLDUSDT": {
       "atr": 0.0008849098645769925,
       "entry": 0.2297,
       "expires": 1798998946350,
-      "hit": 0,
+      "hit": 2,
       "id": "WLDUSDT:-1:1798826146350",
-      "last": 1798826400000,
+      "last": 1798828200000,
       "opened": 1798826146350,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -1286,6 +1320,7 @@
     "BANANAUSDT:1": 1798752681524,
     "BNBUSDT:-1": 1798566854629,
     "DASHUSDT:1": 1798642013275,
+    "DOGEUSDT:-1": 1798828411265,
     "ENAUSDT:1": 1798824159362,
     "ETHUSDT:1": 1798801427434,
     "HOMEUSDT:1": 1798549071921,
