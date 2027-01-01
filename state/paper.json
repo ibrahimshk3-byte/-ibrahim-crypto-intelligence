@@ -1193,7 +1193,62 @@
       ]
     }
   ],
-  "open": {},
+  "open": {
+    "ENAUSDT": {
+      "atr": 0.0008779152701805362,
+      "entry": 0.1311,
+      "expires": 1798996959362,
+      "hit": 0,
+      "id": "ENAUSDT:1:1798824159362",
+      "last": 1798824300000,
+      "opened": 1798824159362,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 0.1309,
+      "risk": 0.0013168729052708042,
+      "score": 85,
+      "side": 1,
+      "stop": 0.1297831270947292,
+      "symbol": "ENAUSDT",
+      "targets": [
+        0.1324168729052708,
+        0.1337337458105416,
+        0.13505061871581242
+      ]
+    },
+    "NEARUSDT": {
+      "atr": 0.015706249711042643,
+      "entry": 2.72,
+      "expires": 1798996958192,
+      "hit": 0,
+      "id": "NEARUSDT:1:1798824158192",
+      "last": 1798824300000,
+      "opened": 1798824158192,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 2.715,
+      "risk": 0.023559374566563963,
+      "score": 85,
+      "side": 1,
+      "stop": 2.696440625433436,
+      "symbol": "NEARUSDT",
+      "targets": [
+        2.7435593745665643,
+        2.767118749133128,
+        2.790678123699692
+      ]
+    }
+  },
   "pending": [],
   "report_day": "2027-01-01",
   "seen": {
@@ -1202,9 +1257,10 @@
     "BANANAUSDT:1": 1798752681524,
     "BNBUSDT:-1": 1798566854629,
     "DASHUSDT:1": 1798642013275,
+    "ENAUSDT:1": 1798824159362,
     "ETHUSDT:1": 1798801427434,
     "HOMEUSDT:1": 1798549071921,
-    "NEARUSDT:1": 1798669035981,
+    "NEARUSDT:1": 1798824158192,
     "PEPEUSDT:-1": 1798806405192,
     "PUMPUSDT:1": 1798540335277,
     "SNDKBUSDT:-1": 1798719974744,
