@@ -1253,17 +1253,18 @@
         2.767118749133128,
         2.790678123699692
       ]
-    }
-  ],
-  "open": {
-    "BICOUSDT": {
+    },
+    {
       "atr": 0.00012288250268626622,
+      "closed": 1798836900000,
       "entry": 0.00965,
+      "exit": 0.0094656762459706,
       "expires": 1799008825612,
       "hit": 0,
       "id": "BICOUSDT:1:1798836025612",
-      "last": 1798836300000,
+      "last": 1798836600000,
       "opened": 1798836025612,
+      "r": -1.0000000000000027,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -1276,6 +1277,7 @@
       "risk": 0.00018432375402939932,
       "score": 90,
       "side": 1,
+      "status": "SL",
       "stop": 0.0094656762459706,
       "symbol": "BICOUSDT",
       "targets": [
@@ -1284,14 +1286,17 @@
         0.010202971262088198
       ]
     },
-    "DOGEUSDT": {
+    {
       "atr": 0.00010143188407366724,
+      "closed": 1798836900000,
       "entry": 0.04618,
+      "exit": 0.0457235565216685,
       "expires": 1799001211265,
-      "hit": 2,
+      "hit": 3,
       "id": "DOGEUSDT:-1:1798828411265",
-      "last": 1798835700000,
+      "last": 1798836600000,
       "opened": 1798828411265,
+      "r": 3.0,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -1302,6 +1307,7 @@
       "risk": 0.00015214782611050085,
       "score": 85,
       "side": -1,
+      "status": "TP3",
       "stop": 0.0463321478261105,
       "symbol": "DOGEUSDT",
       "targets": [
@@ -1310,14 +1316,17 @@
         0.0457235565216685
       ]
     },
-    "WLDUSDT": {
+    {
       "atr": 0.0008849098645769925,
+      "closed": 1798837800000,
       "entry": 0.2297,
+      "exit": 0.22571790560940352,
       "expires": 1798998946350,
-      "hit": 2,
+      "hit": 3,
       "id": "WLDUSDT:-1:1798826146350",
-      "last": 1798835700000,
+      "last": 1798837500000,
       "opened": 1798826146350,
+      "r": 3.0,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -1331,6 +1340,7 @@
       "risk": 0.0013273647968654887,
       "score": 100,
       "side": -1,
+      "status": "TP3",
       "stop": 0.23102736479686548,
       "symbol": "WLDUSDT",
       "targets": [
@@ -1339,7 +1349,8 @@
         0.22571790560940352
       ]
     }
-  },
+  ],
+  "open": {},
   "pending": [],
   "report_day": "2027-01-01",
   "seen": {
