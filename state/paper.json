@@ -1200,7 +1200,7 @@
       "expires": 1798996959362,
       "hit": 0,
       "id": "ENAUSDT:1:1798824159362",
-      "last": 1798824300000,
+      "last": 1798826100000,
       "opened": 1798824159362,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -1225,9 +1225,9 @@
       "atr": 0.015706249711042643,
       "entry": 2.72,
       "expires": 1798996958192,
-      "hit": 0,
+      "hit": 1,
       "id": "NEARUSDT:1:1798824158192",
-      "last": 1798824300000,
+      "last": 1798826100000,
       "opened": 1798824158192,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -1246,6 +1246,35 @@
         2.7435593745665643,
         2.767118749133128,
         2.790678123699692
+      ]
+    },
+    "WLDUSDT": {
+      "atr": 0.0008849098645769925,
+      "entry": 0.2297,
+      "expires": 1798998946350,
+      "hit": 0,
+      "id": "WLDUSDT:-1:1798826146350",
+      "last": 1798826400000,
+      "opened": 1798826146350,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average",
+        "20-bar breakout"
+      ],
+      "reference": 0.2297,
+      "risk": 0.0013273647968654887,
+      "score": 100,
+      "side": -1,
+      "stop": 0.23102736479686548,
+      "symbol": "WLDUSDT",
+      "targets": [
+        0.2283726352031345,
+        0.227045270406269,
+        0.22571790560940352
       ]
     }
   },
@@ -1272,6 +1301,7 @@
     "TAOUSDT:-1": 1798777876687,
     "TRXUSDT:1": 1798669036779,
     "UNIUSDT:1": 1798619323258,
+    "WLDUSDT:-1": 1798826146350,
     "XRPUSDT:-1": 1798732786009,
     "ZECUSDT:1": 1798669034834
   }
