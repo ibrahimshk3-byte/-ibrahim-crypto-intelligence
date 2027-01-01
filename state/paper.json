@@ -1131,13 +1131,41 @@
     }
   ],
   "open": {
+    "PEPEUSDT": {
+      "atr": 1.6821645291740874e-08,
+      "entry": 3.7e-06,
+      "expires": 1798979205192,
+      "hit": 0,
+      "id": "PEPEUSDT:-1:1798806405192",
+      "last": 1798806600000,
+      "opened": 1798806405192,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 3.7e-06,
+      "risk": 2.5232467937611313e-08,
+      "score": 95,
+      "side": -1,
+      "stop": 3.7252324679376113e-06,
+      "symbol": "PEPEUSDT",
+      "targets": [
+        3.674767532062389e-06,
+        3.6495350641247774e-06,
+        3.624302596187166e-06
+      ]
+    },
     "STRKUSDT": {
       "atr": 0.0007047834405945166,
       "entry": 0.08121,
       "expires": 1798974226632,
-      "hit": 1,
+      "hit": 2,
       "id": "STRKUSDT:1:1798801426632",
-      "last": 1798803600000,
+      "last": 1798806300000,
       "opened": 1798801426632,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -1170,7 +1198,7 @@
     "ETHUSDT:1": 1798801427434,
     "HOMEUSDT:1": 1798549071921,
     "NEARUSDT:1": 1798669035981,
-    "PEPEUSDT:-1": 1798457888797,
+    "PEPEUSDT:-1": 1798806405192,
     "PUMPUSDT:1": 1798540335277,
     "SNDKBUSDT:-1": 1798719974744,
     "SOLUSDT:-1": 1798566854186,
