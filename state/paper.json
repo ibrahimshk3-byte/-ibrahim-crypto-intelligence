@@ -1348,17 +1348,18 @@
         0.227045270406269,
         0.22571790560940352
       ]
-    }
-  ],
-  "open": {
-    "ADAUSDT": {
+    },
+    {
       "atr": 0.0003369267539885724,
+      "closed": 1798867800000,
       "entry": 0.12,
+      "exit": 0.11848382960705142,
       "expires": 1799038317538,
-      "hit": 0,
+      "hit": 3,
       "id": "ADAUSDT:-1:1798865517538",
       "last": 1798867500000,
       "opened": 1798865517538,
+      "r": 3.0,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -1370,6 +1371,7 @@
       "risk": 0.0005053901309828585,
       "score": 90,
       "side": -1,
+      "status": "TP3",
       "stop": 0.12050539013098285,
       "symbol": "ADAUSDT",
       "targets": [
@@ -1378,13 +1380,138 @@
         0.11848382960705142
       ]
     },
+    {
+      "atr": 95.10554325515356,
+      "closed": 1798869000000,
+      "entry": 47166.29,
+      "exit": 46738.315055351806,
+      "expires": 1799035625972,
+      "hit": 3,
+      "id": "BTCUSDT:-1:1798862825972",
+      "last": 1798868700000,
+      "opened": 1798862825972,
+      "r": 3.0,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "1d trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 47213.41,
+      "risk": 142.65831488273034,
+      "score": 85,
+      "side": -1,
+      "status": "TP3",
+      "stop": 47308.94831488273,
+      "symbol": "BTCUSDT",
+      "targets": [
+        47023.631685117274,
+        46880.97337023454,
+        46738.315055351806
+      ]
+    },
+    {
+      "atr": 0.1890344918086447,
+      "closed": 1798868700000,
+      "entry": 132.9,
+      "exit": 132.0493447868611,
+      "expires": 1799035627211,
+      "hit": 3,
+      "id": "NVDABUSDT:-1:1798862827211",
+      "last": 1798868400000,
+      "opened": 1798862827211,
+      "r": 3.0,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned"
+      ],
+      "reference": 132.84,
+      "risk": 0.28355173771296704,
+      "score": 85,
+      "side": -1,
+      "status": "TP3",
+      "stop": 133.18355173771297,
+      "symbol": "NVDABUSDT",
+      "targets": [
+        132.61644826228704,
+        132.33289652457407,
+        132.0493447868611
+      ]
+    },
+    {
+      "atr": 0.1279301617566743,
+      "closed": 1798867800000,
+      "entry": 57.76,
+      "exit": 57.184314272094966,
+      "expires": 1799038319330,
+      "hit": 3,
+      "id": "SOLUSDT:-1:1798865519330",
+      "last": 1798867500000,
+      "opened": 1798865519330,
+      "r": 3.0,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "1d trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 57.71,
+      "risk": 0.19189524263501145,
+      "score": 85,
+      "side": -1,
+      "status": "TP3",
+      "stop": 57.95189524263501,
+      "symbol": "SOLUSDT",
+      "targets": [
+        57.568104757364985,
+        57.37620951472997,
+        57.184314272094966
+      ]
+    },
+    {
+      "atr": 0.0014192350674373285,
+      "closed": 1798867800000,
+      "entry": 0.5253,
+      "exit": 0.518913442196532,
+      "expires": 1799038318712,
+      "hit": 3,
+      "id": "SUIUSDT:-1:1798865518712",
+      "last": 1798867500000,
+      "opened": 1798865518712,
+      "r": 3.0,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "MACD momentum rising"
+      ],
+      "reference": 0.5256,
+      "risk": 0.0021288526011559927,
+      "score": 90,
+      "side": -1,
+      "status": "TP3",
+      "stop": 0.527428852601156,
+      "symbol": "SUIUSDT",
+      "targets": [
+        0.523171147398844,
+        0.521042294797688,
+        0.518913442196532
+      ]
+    }
+  ],
+  "open": {
     "BNBUSDT": {
       "atr": 0.8306474257131544,
       "entry": 447.3,
       "expires": 1799038319949,
-      "hit": 0,
+      "hit": 2,
       "id": "BNBUSDT:-1:1798865519949",
-      "last": 1798867500000,
+      "last": 1798869900000,
       "opened": 1798865519949,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -1405,111 +1532,30 @@
         443.5620865842908
       ]
     },
-    "BTCUSDT": {
-      "atr": 95.10554325515356,
-      "entry": 47166.29,
-      "expires": 1799035625972,
-      "hit": 1,
-      "id": "BTCUSDT:-1:1798862825972",
-      "last": 1798867500000,
-      "opened": 1798862825972,
-      "reasons": [
-        "5m, 15m, 1h EMA alignment",
-        "5m MACD, RSI and volume confirmation",
-        "1d trend aligned",
-        "MACD momentum rising",
-        "Volume \u2265 2x average"
-      ],
-      "reference": 47213.41,
-      "risk": 142.65831488273034,
-      "score": 85,
-      "side": -1,
-      "stop": 47308.94831488273,
-      "symbol": "BTCUSDT",
-      "targets": [
-        47023.631685117274,
-        46880.97337023454,
-        46738.315055351806
-      ]
-    },
-    "NVDABUSDT": {
-      "atr": 0.1890344918086447,
-      "entry": 132.9,
-      "expires": 1799035627211,
-      "hit": 1,
-      "id": "NVDABUSDT:-1:1798862827211",
-      "last": 1798867500000,
-      "opened": 1798862827211,
+    "PEPEUSDT": {
+      "atr": 1.7546922950873353e-08,
+      "entry": 3.43e-06,
+      "expires": 1799043011016,
+      "hit": 0,
+      "id": "PEPEUSDT:-1:1798870211016",
+      "last": 1798870500000,
+      "opened": 1798870211016,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
         "4h trend aligned",
         "1d trend aligned"
       ],
-      "reference": 132.84,
-      "risk": 0.28355173771296704,
+      "reference": 3.43e-06,
+      "risk": 2.632038442631003e-08,
       "score": 85,
       "side": -1,
-      "stop": 133.18355173771297,
-      "symbol": "NVDABUSDT",
+      "stop": 3.45632038442631e-06,
+      "symbol": "PEPEUSDT",
       "targets": [
-        132.61644826228704,
-        132.33289652457407,
-        132.0493447868611
-      ]
-    },
-    "SOLUSDT": {
-      "atr": 0.1279301617566743,
-      "entry": 57.76,
-      "expires": 1799038319330,
-      "hit": 1,
-      "id": "SOLUSDT:-1:1798865519330",
-      "last": 1798867500000,
-      "opened": 1798865519330,
-      "reasons": [
-        "5m, 15m, 1h EMA alignment",
-        "5m MACD, RSI and volume confirmation",
-        "1d trend aligned",
-        "MACD momentum rising",
-        "Volume \u2265 2x average"
-      ],
-      "reference": 57.71,
-      "risk": 0.19189524263501145,
-      "score": 85,
-      "side": -1,
-      "stop": 57.95189524263501,
-      "symbol": "SOLUSDT",
-      "targets": [
-        57.568104757364985,
-        57.37620951472997,
-        57.184314272094966
-      ]
-    },
-    "SUIUSDT": {
-      "atr": 0.0014192350674373285,
-      "entry": 0.5253,
-      "expires": 1799038318712,
-      "hit": 0,
-      "id": "SUIUSDT:-1:1798865518712",
-      "last": 1798867500000,
-      "opened": 1798865518712,
-      "reasons": [
-        "5m, 15m, 1h EMA alignment",
-        "5m MACD, RSI and volume confirmation",
-        "4h trend aligned",
-        "1d trend aligned",
-        "MACD momentum rising"
-      ],
-      "reference": 0.5256,
-      "risk": 0.0021288526011559927,
-      "score": 90,
-      "side": -1,
-      "stop": 0.527428852601156,
-      "symbol": "SUIUSDT",
-      "targets": [
-        0.523171147398844,
-        0.521042294797688,
-        0.518913442196532
+        3.4036796155736903e-06,
+        3.37735923114738e-06,
+        3.35103884672107e-06
       ]
     }
   },
@@ -1529,7 +1575,7 @@
     "HOMEUSDT:1": 1798549071921,
     "NEARUSDT:1": 1798824158192,
     "NVDABUSDT:-1": 1798862827211,
-    "PEPEUSDT:-1": 1798806405192,
+    "PEPEUSDT:-1": 1798870211016,
     "PUMPUSDT:1": 1798540335277,
     "SNDKBUSDT:-1": 1798719974744,
     "SOLUSDT:-1": 1798865519330,
