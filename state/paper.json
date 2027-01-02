@@ -1502,6 +1502,36 @@
         0.521042294797688,
         0.518913442196532
       ]
+    },
+    {
+      "atr": 1.7546922950873353e-08,
+      "closed": 1798875900000,
+      "entry": 3.43e-06,
+      "exit": 3.35103884672107e-06,
+      "expires": 1799043011016,
+      "hit": 3,
+      "id": "PEPEUSDT:-1:1798870211016",
+      "last": 1798875600000,
+      "opened": 1798870211016,
+      "r": 3.0,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned"
+      ],
+      "reference": 3.43e-06,
+      "risk": 2.632038442631003e-08,
+      "score": 85,
+      "side": -1,
+      "status": "TP3",
+      "stop": 3.45632038442631e-06,
+      "symbol": "PEPEUSDT",
+      "targets": [
+        3.4036796155736903e-06,
+        3.37735923114738e-06,
+        3.35103884672107e-06
+      ]
     }
   ],
   "open": {
@@ -1511,7 +1541,7 @@
       "expires": 1799038319949,
       "hit": 2,
       "id": "BNBUSDT:-1:1798865519949",
-      "last": 1798873200000,
+      "last": 1798876200000,
       "opened": 1798865519949,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -1530,32 +1560,6 @@
         446.05402886143025,
         444.80805772286055,
         443.5620865842908
-      ]
-    },
-    "PEPEUSDT": {
-      "atr": 1.7546922950873353e-08,
-      "entry": 3.43e-06,
-      "expires": 1799043011016,
-      "hit": 0,
-      "id": "PEPEUSDT:-1:1798870211016",
-      "last": 1798873200000,
-      "opened": 1798870211016,
-      "reasons": [
-        "5m, 15m, 1h EMA alignment",
-        "5m MACD, RSI and volume confirmation",
-        "4h trend aligned",
-        "1d trend aligned"
-      ],
-      "reference": 3.43e-06,
-      "risk": 2.632038442631003e-08,
-      "score": 85,
-      "side": -1,
-      "stop": 3.45632038442631e-06,
-      "symbol": "PEPEUSDT",
-      "targets": [
-        3.4036796155736903e-06,
-        3.37735923114738e-06,
-        3.35103884672107e-06
       ]
     }
   },
