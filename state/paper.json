@@ -1596,13 +1596,43 @@
       ]
     }
   ],
-  "open": {},
-  "pending": [],
+  "open": {
+    "BANANAUSDT": {
+      "atr": 0.1463318948114467,
+      "entry": 5.499,
+      "expires": 1799075735886,
+      "hit": 0,
+      "id": "BANANAUSDT:1:1798902935886",
+      "last": 1798903200000,
+      "opened": 1798902935886,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "MACD momentum rising"
+      ],
+      "reference": 5.564,
+      "risk": 0.21949784221717006,
+      "score": 90,
+      "side": 1,
+      "stop": 5.279502157782829,
+      "symbol": "BANANAUSDT",
+      "targets": [
+        5.71849784221717,
+        5.937995684434339,
+        6.15749352665151
+      ]
+    }
+  },
+  "pending": [
+    "IBRAHIM CRYPTO INTELLIGENCE\nBUY / LONG idea | BANANAUSDT\nReference entry: 5.499 USDT\nSL: 5.27950216\nTP1: 5.71849784 (1R)\nTP2: 5.93799568 (2R)\nTP3: 6.15749353 (3R)\nStrategy score: 90/100 (not probability)\n5m, 15m, 1h EMA alignment\n5m MACD, RSI and volume confirmation\n4h trend aligned\n1d trend aligned\nMACD momentum rising\nObserved: 2027-01-02 15:15 UTC\n\nFear & Greed: 12/100 (Extreme Fear) \u2014 Alternative.me\nMarket cap 24h: -8.09% | BTC dominance: 54.8% \u2014 CoinGecko\nRecent headline (unverified): XRP price at Jan 2, 2027 at 6am EST Crypto Prediction Market - Robinhood \u2014 Google News\nPaper signal only; spot data, no orders. Tracking starts next full 5m bar. TP1/2 are milestones; simulated exit at TP3/SL/expiry. Price may change."
+  ],
   "report_day": "2027-01-02",
   "seen": {
     "ADAUSDT:-1": 1798865517538,
     "ALGOUSDT:1": 1798647898172,
-    "BANANAUSDT:1": 1798752681524,
+    "BANANAUSDT:1": 1798902935886,
     "BICOUSDT:1": 1798836025612,
     "BNBUSDT:-1": 1798865519949,
     "BTCUSDT:-1": 1798862825972,
