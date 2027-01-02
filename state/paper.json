@@ -1351,13 +1351,67 @@
     }
   ],
   "open": {
+    "ADAUSDT": {
+      "atr": 0.0003369267539885724,
+      "entry": 0.12,
+      "expires": 1799038317538,
+      "hit": 0,
+      "id": "ADAUSDT:-1:1798865517538",
+      "last": 1798865700000,
+      "opened": 1798865517538,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 0.1201,
+      "risk": 0.0005053901309828585,
+      "score": 90,
+      "side": -1,
+      "stop": 0.12050539013098285,
+      "symbol": "ADAUSDT",
+      "targets": [
+        0.11949460986901714,
+        0.11898921973803428,
+        0.11848382960705142
+      ]
+    },
+    "BNBUSDT": {
+      "atr": 0.8306474257131544,
+      "entry": 447.3,
+      "expires": 1799038319949,
+      "hit": 0,
+      "id": "BNBUSDT:-1:1798865519949",
+      "last": 1798865700000,
+      "opened": 1798865519949,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "1d trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 447.4,
+      "risk": 1.2459711385697316,
+      "score": 85,
+      "side": -1,
+      "stop": 448.54597113856977,
+      "symbol": "BNBUSDT",
+      "targets": [
+        446.05402886143025,
+        444.80805772286055,
+        443.5620865842908
+      ]
+    },
     "BTCUSDT": {
       "atr": 95.10554325515356,
       "entry": 47166.29,
       "expires": 1799035625972,
-      "hit": 0,
+      "hit": 1,
       "id": "BTCUSDT:-1:1798862825972",
-      "last": 1798863000000,
+      "last": 1798865400000,
       "opened": 1798862825972,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -1382,9 +1436,9 @@
       "atr": 0.1890344918086447,
       "entry": 132.9,
       "expires": 1799035627211,
-      "hit": 0,
+      "hit": 1,
       "id": "NVDABUSDT:-1:1798862827211",
-      "last": 1798863000000,
+      "last": 1798865400000,
       "opened": 1798862827211,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
@@ -1403,16 +1457,70 @@
         132.33289652457407,
         132.0493447868611
       ]
+    },
+    "SOLUSDT": {
+      "atr": 0.1279301617566743,
+      "entry": 57.76,
+      "expires": 1799038319330,
+      "hit": 0,
+      "id": "SOLUSDT:-1:1798865519330",
+      "last": 1798865700000,
+      "opened": 1798865519330,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "1d trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 57.71,
+      "risk": 0.19189524263501145,
+      "score": 85,
+      "side": -1,
+      "stop": 57.95189524263501,
+      "symbol": "SOLUSDT",
+      "targets": [
+        57.568104757364985,
+        57.37620951472997,
+        57.184314272094966
+      ]
+    },
+    "SUIUSDT": {
+      "atr": 0.0014192350674373285,
+      "entry": 0.5253,
+      "expires": 1799038318712,
+      "hit": 0,
+      "id": "SUIUSDT:-1:1798865518712",
+      "last": 1798865700000,
+      "opened": 1798865518712,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "MACD momentum rising"
+      ],
+      "reference": 0.5256,
+      "risk": 0.0021288526011559927,
+      "score": 90,
+      "side": -1,
+      "stop": 0.527428852601156,
+      "symbol": "SUIUSDT",
+      "targets": [
+        0.523171147398844,
+        0.521042294797688,
+        0.518913442196532
+      ]
     }
   },
   "pending": [],
   "report_day": "2027-01-02",
   "seen": {
-    "ADAUSDT:-1": 1798604724551,
+    "ADAUSDT:-1": 1798865517538,
     "ALGOUSDT:1": 1798647898172,
     "BANANAUSDT:1": 1798752681524,
     "BICOUSDT:1": 1798836025612,
-    "BNBUSDT:-1": 1798566854629,
+    "BNBUSDT:-1": 1798865519949,
     "BTCUSDT:-1": 1798862825972,
     "DASHUSDT:1": 1798642013275,
     "DOGEUSDT:-1": 1798828411265,
@@ -1424,11 +1532,11 @@
     "PEPEUSDT:-1": 1798806405192,
     "PUMPUSDT:1": 1798540335277,
     "SNDKBUSDT:-1": 1798719974744,
-    "SOLUSDT:-1": 1798566854186,
+    "SOLUSDT:-1": 1798865519330,
     "SOLUSDT:1": 1798801425388,
     "SOXLBUSDT:-1": 1798719973607,
     "STRKUSDT:1": 1798801426632,
-    "SUIUSDT:-1": 1798761205855,
+    "SUIUSDT:-1": 1798865518712,
     "TAOUSDT:-1": 1798777876687,
     "TRXUSDT:1": 1798669036779,
     "UNIUSDT:1": 1798619323258,
