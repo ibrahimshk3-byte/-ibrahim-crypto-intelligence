@@ -1594,17 +1594,18 @@
         143.7358658347638,
         143.10379875214574
       ]
-    }
-  ],
-  "open": {
-    "BANANAUSDT": {
+    },
+    {
       "atr": 0.1463318948114467,
+      "closed": 1798904100000,
       "entry": 5.499,
+      "exit": 5.279502157782829,
       "expires": 1799075735886,
       "hit": 0,
       "id": "BANANAUSDT:1:1798902935886",
-      "last": 1798903200000,
+      "last": 1798903800000,
       "opened": 1798902935886,
+      "r": -1.000000000000001,
       "reasons": [
         "5m, 15m, 1h EMA alignment",
         "5m MACD, RSI and volume confirmation",
@@ -1616,6 +1617,7 @@
       "risk": 0.21949784221717006,
       "score": 90,
       "side": 1,
+      "status": "SL",
       "stop": 5.279502157782829,
       "symbol": "BANANAUSDT",
       "targets": [
@@ -1624,13 +1626,40 @@
         6.15749352665151
       ]
     }
-  },
-  "pending": [
-    "IBRAHIM CRYPTO INTELLIGENCE\nBUY / LONG idea | BANANAUSDT\nReference entry: 5.499 USDT\nSL: 5.27950216\nTP1: 5.71849784 (1R)\nTP2: 5.93799568 (2R)\nTP3: 6.15749353 (3R)\nStrategy score: 90/100 (not probability)\n5m, 15m, 1h EMA alignment\n5m MACD, RSI and volume confirmation\n4h trend aligned\n1d trend aligned\nMACD momentum rising\nObserved: 2027-01-02 15:15 UTC\n\nFear & Greed: 12/100 (Extreme Fear) \u2014 Alternative.me\nMarket cap 24h: -8.09% | BTC dominance: 54.8% \u2014 CoinGecko\nRecent headline (unverified): XRP price at Jan 2, 2027 at 6am EST Crypto Prediction Market - Robinhood \u2014 Google News\nPaper signal only; spot data, no orders. Tracking starts next full 5m bar. TP1/2 are milestones; simulated exit at TP3/SL/expiry. Price may change."
   ],
+  "open": {
+    "ADAUSDT": {
+      "atr": 0.0005234285923266844,
+      "entry": 0.1161,
+      "expires": 1799077755283,
+      "hit": 0,
+      "id": "ADAUSDT:-1:1798904955283",
+      "last": 1798905000000,
+      "opened": 1798904955283,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "MACD momentum rising"
+      ],
+      "reference": 0.116,
+      "risk": 0.0007851428884900265,
+      "score": 90,
+      "side": -1,
+      "stop": 0.11688514288849002,
+      "symbol": "ADAUSDT",
+      "targets": [
+        0.11531485711150997,
+        0.11452971422301994,
+        0.11374457133452992
+      ]
+    }
+  },
+  "pending": [],
   "report_day": "2027-01-02",
   "seen": {
-    "ADAUSDT:-1": 1798865517538,
+    "ADAUSDT:-1": 1798904955283,
     "ALGOUSDT:1": 1798647898172,
     "BANANAUSDT:1": 1798902935886,
     "BICOUSDT:1": 1798836025612,
