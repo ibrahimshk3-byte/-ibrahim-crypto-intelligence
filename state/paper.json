@@ -1350,7 +1350,61 @@
       ]
     }
   ],
-  "open": {},
+  "open": {
+    "BTCUSDT": {
+      "atr": 95.10554325515356,
+      "entry": 47166.29,
+      "expires": 1799035625972,
+      "hit": 0,
+      "id": "BTCUSDT:-1:1798862825972",
+      "last": 1798863000000,
+      "opened": 1798862825972,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "1d trend aligned",
+        "MACD momentum rising",
+        "Volume \u2265 2x average"
+      ],
+      "reference": 47213.41,
+      "risk": 142.65831488273034,
+      "score": 85,
+      "side": -1,
+      "stop": 47308.94831488273,
+      "symbol": "BTCUSDT",
+      "targets": [
+        47023.631685117274,
+        46880.97337023454,
+        46738.315055351806
+      ]
+    },
+    "NVDABUSDT": {
+      "atr": 0.1890344918086447,
+      "entry": 132.9,
+      "expires": 1799035627211,
+      "hit": 0,
+      "id": "NVDABUSDT:-1:1798862827211",
+      "last": 1798863000000,
+      "opened": 1798862827211,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned"
+      ],
+      "reference": 132.84,
+      "risk": 0.28355173771296704,
+      "score": 85,
+      "side": -1,
+      "stop": 133.18355173771297,
+      "symbol": "NVDABUSDT",
+      "targets": [
+        132.61644826228704,
+        132.33289652457407,
+        132.0493447868611
+      ]
+    }
+  },
   "pending": [],
   "report_day": "2027-01-02",
   "seen": {
@@ -1359,12 +1413,14 @@
     "BANANAUSDT:1": 1798752681524,
     "BICOUSDT:1": 1798836025612,
     "BNBUSDT:-1": 1798566854629,
+    "BTCUSDT:-1": 1798862825972,
     "DASHUSDT:1": 1798642013275,
     "DOGEUSDT:-1": 1798828411265,
     "ENAUSDT:1": 1798824159362,
     "ETHUSDT:1": 1798801427434,
     "HOMEUSDT:1": 1798549071921,
     "NEARUSDT:1": 1798824158192,
+    "NVDABUSDT:-1": 1798862827211,
     "PEPEUSDT:-1": 1798806405192,
     "PUMPUSDT:1": 1798540335277,
     "SNDKBUSDT:-1": 1798719974744,
