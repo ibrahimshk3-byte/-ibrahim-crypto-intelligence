@@ -1565,7 +1565,35 @@
       ]
     }
   ],
-  "open": {},
+  "open": {
+    "TAOUSDT": {
+      "atr": 0.42137805507872617,
+      "entry": 145.0,
+      "expires": 1799060161542,
+      "hit": 0,
+      "id": "TAOUSDT:-1:1798887361542",
+      "last": 1798887600000,
+      "opened": 1798887361542,
+      "reasons": [
+        "5m, 15m, 1h EMA alignment",
+        "5m MACD, RSI and volume confirmation",
+        "4h trend aligned",
+        "1d trend aligned",
+        "MACD momentum rising"
+      ],
+      "reference": 145.0,
+      "risk": 0.6320670826180892,
+      "score": 90,
+      "side": -1,
+      "stop": 145.63206708261808,
+      "symbol": "TAOUSDT",
+      "targets": [
+        144.36793291738192,
+        143.7358658347638,
+        143.10379875214574
+      ]
+    }
+  },
   "pending": [],
   "report_day": "2027-01-02",
   "seen": {
@@ -1590,7 +1618,7 @@
     "SOXLBUSDT:-1": 1798719973607,
     "STRKUSDT:1": 1798801426632,
     "SUIUSDT:-1": 1798865518712,
-    "TAOUSDT:-1": 1798777876687,
+    "TAOUSDT:-1": 1798887361542,
     "TRXUSDT:1": 1798669036779,
     "UNIUSDT:1": 1798619323258,
     "WLDUSDT:-1": 1798826146350,
